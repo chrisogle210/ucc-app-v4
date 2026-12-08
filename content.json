@@ -1,0 +1,170 @@
+{
+  "stories": [
+    [
+      "baptism",
+      "Made New",
+      "Faith stories",
+      "November 15, 2026",
+      "Two public professions of faith in Jesus Christ through believer’s baptism.",
+      "baptism-service"
+    ],
+    [
+      "portrait",
+      "Left It in the Water",
+      "Faith stories",
+      "November 15, 2026",
+      "Celebrating baptism and new life in Christ.",
+      "baptism-moment"
+    ],
+    [
+      "decision",
+      "A Decision for Christ",
+      "Faith stories",
+      "November 29, 2026",
+      "The church celebrated another decision for Christ and a request for baptism.",
+      ""
+    ],
+    [
+      "faith",
+      "Public Professions of Faith",
+      "Faith stories",
+      "November 22, 2026",
+      "Celebrating two public professions of faith in Jesus Christ.",
+      ""
+    ],
+    [
+      "turkeys",
+      "Faith in Action",
+      "Outreach",
+      "November 21, 2026",
+      "Members prepared smoked turkeys for the Thanksgiving outreach. The church reported 71 dinner attendees and 30 additional families receiving a turkey and canned goods.",
+      "smoker"
+    ],
+    [
+      "volunteers",
+      "Behind the Scenes",
+      "Outreach",
+      "November 2026",
+      "A look at the hands and time behind the Thanksgiving meal.",
+      "fire"
+    ],
+    [
+      "few-cans",
+      "From a Few Cans",
+      "Food pantry",
+      "November 11, 2026",
+      "The pantry began with a calling to give and serve in May. By November, food donations had multiplied.",
+      ""
+    ],
+    [
+      "pantry",
+      "You Cannot Outgive the Lord",
+      "Food pantry",
+      "November 25, 2026",
+      "The church celebrated a substantial donation of pantry supplies.",
+      ""
+    ],
+    [
+      "thanksgiving",
+      "A Thanksgiving to Remember",
+      "Outreach",
+      "November 21, 2026",
+      "Seventy-one people attended dinner, with 30 additional families receiving smoked turkey and canned goods, according to the November 21 post.",
+      "thanksgiving-reel"
+    ],
+    [
+      "missions",
+      "From Upatoi to the World",
+      "Global missions",
+      "November 17, 2026",
+      "The Upatoi Women’s Club packed and prayed over 60 Operation Christmas Child shoeboxes before delivering them to the local drop-off point.",
+      ""
+    ],
+    [
+      "trivia",
+      "A Little Friendly Competition",
+      "Church life",
+      "November 15, 2026",
+      "Congratulations to the winner of the church trivia raffle!",
+      ""
+    ],
+    [
+      "preparation",
+      "Preparing for Baptism",
+      "Faith stories",
+      "November 14, 2026",
+      "The church announced two baptisms planned for the following day.",
+      ""
+    ],
+    [
+      "outdoors",
+      "Beyond the Pulpit",
+      "Outdoors ministry",
+      "November 11, 2026",
+      "Hunting fellowship and conversations about Jesus in the woods.",
+      ""
+    ],
+    [
+      "hunting",
+      "Thanksgiving in the Woods",
+      "Outdoors ministry",
+      "November 26, 2026",
+      "The church shared a Thanksgiving hunting outing.",
+      ""
+    ]
+  ],
+  "videos": [
+    [
+      "worship",
+      "Together in Worship",
+      "Worship"
+    ],
+    [
+      "message",
+      "From the Pulpit",
+      "Worship"
+    ],
+    [
+      "sunday",
+      "Sunday at UCC",
+      "Worship"
+    ],
+    [
+      "baptism-service",
+      "Made New",
+      "Faith stories"
+    ],
+    [
+      "baptism-moment",
+      "Left It in the Water",
+      "Faith stories"
+    ],
+    [
+      "faith-service",
+      "A Moment of Faith",
+      "Faith stories"
+    ],
+    [
+      "smoker",
+      "Faith in Action",
+      "Outreach"
+    ],
+    [
+      "fire",
+      "Behind the Scenes",
+      "Outreach"
+    ],
+    [
+      "thanksgiving-reel",
+      "Thanksgiving Outreach",
+      "Outreach"
+    ]
+  ],
+  "announcements": [],
+  "events": [],
+  "hero": {
+    "title": "Life beyond Sunday.",
+    "subtitle": "Rooted in Christ. Growing together.",
+    "image": "baptism.jpg"
+  }
+}

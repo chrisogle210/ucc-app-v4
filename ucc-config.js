@@ -1,0 +1,1 @@
+const UCC_URL="https://bsyivvoxuezowkrqjrny.supabase.co", UCC_KEY="sb_publishable_7nJLWBg3Gk7DV95s7pw3mg_z95pEdsZ"; const db=window.supabase.createClient(UCC_URL,UCC_KEY);
